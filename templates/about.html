@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block title %}About — My ToDo{% endblock %}
+
+{% block body %}
+
+<div class="card" style="text-align:center; padding: 3rem 2rem;">
+    <div style="font-size: 3rem; margin-bottom: 1.2rem;">✅</div>
+    <div class="section-label" style="justify-content:center; display:block;">About</div>
+    <div class="section-title" style="margin-bottom: 1rem;">My ToDo App</div>
+    <p style="color: var(--muted); max-width: 420px; margin: 0 auto 2rem; font-size: 0.9rem; line-height: 1.7;">
+        A minimal, fast task manager built with Flask and SQLite.
+        Add, edit, and delete tasks — nothing more, nothing less.
+    </p>
+    <div style="display:flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 2rem;">
+        <span style="background: var(--surface); border: 1px solid var(--border); padding: 5px 14px; border-radius: 20px; font-size: 0.78rem; color: var(--muted);">Python / Flask</span>
+        <span style="background: var(--surface); border: 1px solid var(--border); padding: 5px 14px; border-radius: 20px; font-size: 0.78rem; color: var(--muted);">SQLite + SQLAlchemy</span>
+        <span style="background: var(--surface); border: 1px solid var(--border); padding: 5px 14px; border-radius: 20px; font-size: 0.78rem; color: var(--muted);">Jinja2 Templates</span>
+    </div>
+    <a href="/" class="btn btn-primary">← Back to Tasks</a>
+</div>
+
+{% endblock body %}
